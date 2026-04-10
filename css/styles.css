@@ -1,0 +1,431 @@
+*{box-sizing: border-box;}
+/*Contenu partagé (nav, footer)*/
+.container{
+  width:90%;
+  max-width: 1200px;
+  margin : 0 auto;
+}
+
+.actuel{
+  text-decoration: underline;
+}
+
+header{
+  background-color:#474E4F;
+  color:#F5F8F8 ;
+}
+
+nav li{
+  display:inline-block;
+  text-align:left;
+}
+
+nav ul{
+  padding:0px;
+}
+
+nav li a{
+  text-decoration: none;
+  color:#F5F8F8 ;
+  text-align:left;
+  background-color:#8B9DA6 ;
+  border-radius:5%;
+  margin-right:10px;
+  padding:5px;
+}
+
+nav li a:hover{
+  background-color: #8B9DA6 ;
+  color:#474E4F ;
+}
+  
+
+.stylecommun{
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+
+.titre{
+  font-size:x-large;
+  color:#F5F8F8;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  text-decoration:none;
+  font-weight:700;
+  margin-top:20px;
+}
+
+footer{
+  background-color: #474E4F;
+  padding-bottom : 10px;
+  color:#F5F8F8;
+  text-align:center;
+  padding-top:5px;
+}
+
+/*Fin du contenu partagé*/ 
+
+
+/* page nous contacter*/
+.carte-contact{
+	margin : 0 auto;
+  padding:220px;
+  text-align:center;
+}
+
+.image-de-fond{
+  background-image: url(../img/imageMontagne.jpg);
+  background-size: cover;
+  /* source de l'image de fond : https://pixabay.com/fr/photos/tyrol-du-sud-montagnes-dolomites-8023224/ */
+}
+
+.image-de-fond a{
+  background-color:#8B9DA6;
+  color:#F5F8F8;
+  padding : 5px;
+  text-decoration:none;
+}
+
+.image-de-fond a:hover{
+  background-color:#474E4F
+  
+}
+
+.mainContact{
+  margin-bottom:20px;
+}
+
+.h2contact{
+  color:#474E4F;
+}
+
+
+/* fin page nous contacter*/
+
+/*page produits cartes*/
+
+/* les images des produits 1 et 2 m'appartiennent (Hubert)*/
+
+.carteProduit{
+  border:2px solid;
+  border: 1px solid;
+	width: 50%;
+	justify-content: center;
+	margin : 0 auto;
+  text-align:center;
+  margin-top:10px;
+  margin-bottom:30px;
+  height: 520px;
+  color:#474E4F;
+  /* je sais que height est utilisé exceptionnellement, mais je ne savais pas comment ajuster la hauteur autrement.*/
+}
+
+.imgProduit1{
+  margin-top:10px;
+}
+
+.carteProduit p{
+  margin:20px;
+}
+
+.boutonProduit{
+  padding:10px;
+  background-color:#ABA6A4 ;
+  margin: 30px;
+  color:#F5F8F8 ;
+  text-decoration:none;
+}
+
+.boutonProduit:hover{
+  background-color: #8B9DA6;;
+}
+
+/* fin style de la liste des produits*/
+
+/*style pages produits*/
+
+.pageProduit{
+  text-align:left;
+  width:50%;
+}
+
+.pageProduit img{
+  width:100%;
+  height:300px;
+}
+
+/* fin*/
+
+/*style articles*/
+
+.article2{
+  width:100%;
+  color:#474E4F;
+}
+
+.article2 ul{
+  padding:0px;
+}
+
+.article2 ul li {
+  background-color:#8B9DA6; 
+  display:inline-block;
+  margin-right:10px;
+  padding:10px;
+  text-align:left;
+}
+
+.article2 img{
+  width:100%;
+  height:300px;
+}
+
+.etoiles{
+  width:50px;
+  height:100px;
+}
+
+/*fin articles*/
+/*STYLE JUSTIN (Page nouvelles)*/
+.img1 { 
+  
+  display: block; 
+  margin: 2px black; 
+} 
+.nouvelle{ 
+  background-color: #8B9DA6; 
+  margin: 10px; 
+  width: 100%; 
+  overflow: hidden; 
+  margin-bottom:20px;
+} 
+.nouvelle p{
+  margin-bottom:10px;
+}
+.lienN{ 
+  text-decoration: none; 
+  color:#F5F8F8 ; 
+  background-color:#080a0a ; 
+  margin-right:10px; 
+  padding:10px; 
+  display: inline-block;
+} 
+.lienN:hover{
+  background-color:#ABA6A4;
+  color:#474E4F;
+}
+.motsclé { 
+  padding: 10px; 
+  margin-right: 10px;  
+  display: inline-block;  
+  color:#080a0a; 
+  background-color: #8B9DA6; 
+  margin-bottom: 30px; 
+} 
+.titreNouvelle { 
+  font-size: 26px; 
+  text-decoration: none; 
+} 
+#centre { 
+margin: 10px; 
+} 
+.commentaire { 
+ background-color: #8B9DA6; 
+ padding: 10px; 
+ margin: 10px;  
+} 
+/*fin*/
+
+/*Liens extérieurs*/
+#garneau a{
+  text-decoration: none;
+  color:#F5F8F8;
+}
+
+#milan a{
+  text-decoration:none;
+  color:#ABA6A4;
+}
+
+#notes a{
+  text-decoration:none;
+  color:#8B9DA6;
+}
+/*Fin du style pour les liens extérieurs*/
+
+/*Style page d'accueil*/
+.h2op{ 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  background-image: url(../img/imageaccueil.jpg); 
+  background-position: center; 
+  background-size: cover; 
+  background-repeat: no-repeat; 
+  overflow: hidden; 
+  padding: 120px;
+  /* margin: 0 auto; */
+}
+
+
+.titreAcceuil{ 
+  font-size:60px; 
+  color:#F5F8F8; 
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; 
+  text-decoration:none; 
+  font-weight:700; 
+  text-align: center; 
+  padding: 10px; 
+  width: 100%;
+} 
+
+.lienbtn{
+  
+  width: 100%;
+  text-decoration: none; 
+  text-align: center;
+  color:#F5F8F8 ; 
+  background-color:#080a0a ; 
+  padding:10px; 
+} /*En modifiant le code de Justin, je n'arrivais pas à modifier le bouton pour qu'il se positionne en bas du slogan...*
+
+/* CSS PARTIE 2*/
+
+.flex-titre{
+  display: flex;
+  align-items:center;
+  justify-content: space-between;
+}
+
+/*Tableaux*/
+
+td,th{
+  border:1px solid;
+  padding:5px 15px;
+  text-align: center;
+}
+
+
+table{
+  border-collapse: collapse;
+}
+thead, th{
+  background-color: lightgray;
+  font-weight: 700;
+}
+tfoot td{
+    font-style: italic;
+}
+
+.carte{
+  margin : 0 auto;
+  width:80%;
+  margin-top: 30px;
+}
+
+/*Fils d'ariane*/
+
+.fils-ariane nav ul li a{
+  background-color: white;
+  color:#474E4F
+
+}
+
+/* Produits flex */
+
+.flex-produits{
+  display:flex;
+  flex-wrap: wrap;
+}
+
+.containerflex{
+  display: flex;
+  align-items: center;
+  width:90%;
+}
+
+/*Nouvelles flex*/
+.flex-nouvelles{
+display: flex;
+}
+.txt-nouvelles{
+  width:75%;
+}
+.img-nouvelles{
+  width:25%;
+}
+
+.video{
+  width: 50%;
+  margin-bottom: 15px;
+  margin-top:15px;
+}
+
+.flex-video{
+  display: flex;
+  align-items: center;
+}
+
+/* CSS pour le aside */
+.containerarticle2{ 
+    display: flex; 
+  align-items:flex-start; 
+ width: 90%; 
+} 
+aside {        
+  min-width: 200px;   
+  background-color: #ABA6A4; 
+  padding: 50px; 
+  width: 33.3%; 
+  margin:10px; 
+} 
+.ligne{
+  padding:1px;
+  width:100%;
+  background-color: #080a0a;
+}
+
+.flex{
+  display:flex;
+  justify-content: space-between;
+}
+
+.lien-aside{
+    text-decoration:none;
+    color:white;
+    background-color:#ABA6A4;
+    padding:0px;
+}
+
+
+/* CSS pour la page des produits flex*/
+.carteProduit{ 
+  display: flex; 
+  width: 30%; 
+  margin:30px; 
+  flex-direction: column; 
+  text-align:center; 
+  color:#ffffff; 
+  background-color: #474E4F; 
+  margin-top:220px;
+  padding-bottom: 200px;
+} 
+.imgProduit1{ 
+  margin-top:10px; 
+} 
+.boutonProduit{ 
+  padding:10px; 
+  background-color:#ABA6A4 ; 
+  color:#F5F8F8 ; 
+  text-decoration:none; 
+} 
+.boutonProduit:hover{ 
+  background-color: #8B9DA6;; 
+} 
+.flex1 { 
+  display: flex; 
+  flex-direction: row; 
+  justify-content: center; 
+} 
+
+
